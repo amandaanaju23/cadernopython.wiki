@@ -31,3 +31,23 @@ https://github.com/amandaanaju23/cadernopython/blob/main/multiplicador.py
 
 2- Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
 https://github.com/amandaanaju23/cadernopython/blob/main/idadee.py
+
+
+# 3 - Jogo RENPY
+Perguntas:
+
+3.1 - O que é RENPY?
+
+R:
+
+3.2 - Como feito para instalar e criar um novo jogo no RENPY?
+
+R:
+
+3.3 - Qual o comando para criar um novo personagem?
+
+R:
+
+3.4 - Como exibir a fala do personagem?
+
+R:
