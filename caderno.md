@@ -49,8 +49,8 @@ Crie um novo projeto escolhendo "Criar novo projeto" no iniciador.O iniciador so
 
 3.3 - Qual o comando para criar um novo personagem?
 
-R:define e= character("NOME DO PERSONAGEM")
-  define b= character("NOME DO PERSONAGEM")
+R:`define e= character("NOME DO PERSONAGEM")`
+  `define b= character("NOME DO PERSONAGEM")`
 
 3.4 - Como exibir a fala do personagem?
 
