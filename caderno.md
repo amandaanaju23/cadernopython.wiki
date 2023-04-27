@@ -55,4 +55,7 @@ R:`define e= character("NOME DO PERSONAGEM")`
 
 3.4 - Como exibir a fala do personagem?
 
-R:
+R:é preciso anunciar qual personagem vai falar usando o comando:
+
+`show` nome do personagem
+em seguida digite o "Character" que define o personagem e na mesma linha escreva dentro de aspas a fala
