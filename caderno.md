@@ -42,11 +42,15 @@ R:Ren'Py é um mecanismo de novela visual - usado por milhares de criadores de t
 
 3.2 - Como feito para instalar e criar um novo jogo no RENPY?
 
-R:
+R:Depois de baixar o Ren'Py, você deseja extraí-lo e executá-lo.
+No Windows, clique duas vezes no arquivo executável que você baixou. Ele extrairá o Ren'Py em uma pasta chamada renpy-<version>. Você pode mudar para essa pasta e executar renpy.exe. (O arquivo renpy.exe pode ser apresentado como renpy se as extensões estiverem ocultas.)
+
+Crie um novo projeto escolhendo "Criar novo projeto" no iniciador.O iniciador solicitará um nome de projeto. Como "A pergunta" já foi respondida, você deve inserir algo diferente, como "Minha pergunta" e digitar enter.Depois disso, o iniciador solicitará que você selecione a resolução do projeto. 1280x720 é um bom compromisso entre o tamanho do jogo e a qualidade da imagem.O iniciador solicitará que você escolha um esquema de cores.Neste ponto, Ren'Py processará um pouco e cuspirá um modelo de jogo simples. O modelo usava arte e texto de espaço reservado, mas é executável e oferece suporte aos recursos esperados, como reversão, carregamento e salvamento. Escolha "Launch Project" para executá-lo.
 
 3.3 - Qual o comando para criar um novo personagem?
 
-R:
+R:define e= character("NOME DO PERSONAGEM")
+  define b= character("NOME DO PERSONAGEM")
 
 3.4 - Como exibir a fala do personagem?
 
