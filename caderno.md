@@ -38,7 +38,7 @@ Perguntas:
 
 3.1 - O que é RENPY?
 
-R:
+R:Ren'Py é um mecanismo de novela visual - usado por milhares de criadores de todo o mundo, que ajuda você a usar palavras, imagens e sons para contar histórias interativas que rodam em computadores e dispositivos móveis. além de ser uma linguagem facil de aprender.
 
 3.2 - Como feito para instalar e criar um novo jogo no RENPY?
 
