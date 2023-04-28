@@ -58,4 +58,9 @@ R:`define e= character("NOME DO PERSONAGEM")`
 R:é preciso anunciar qual personagem vai falar usando o comando:
 
 `show` nome do personagem
-em seguida digite o "Character" que define o personagem e na mesma linha escreva dentro de aspas a fala
+em seguida digite o "Character" que define o personagem e na mesma linha escreva dentro de aspas a fala 
+
+# 4 - Menu interativo RENPY
+4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
+
+R:
