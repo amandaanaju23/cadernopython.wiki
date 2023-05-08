@@ -103,6 +103,8 @@ r: https://github.com/amandaanaju23/cadernopython/commit/5d9f3937e598627a7554892
 
 5.2 - Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius.
 
+r: https://github.com/amandaanaju23/cadernopython/commit/02d22344aa2a716dcec74312381070bb00830e7b
+
 C = 5 * ((F-32) / 9).
 
 5.3 - Faça um programa que peça para o usuário digite uma letra e verifique se a letra é vogal ou consoante
