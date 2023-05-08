@@ -97,9 +97,9 @@ R:A `menu `declaração permite apresentar uma escolha ao jogador:
 
 r: 
 
-nome=input("Qual seu nome?")
+`nome=input("Qual seu nome?")`
 
-print("Seja bem vindo",nome)
+`print("Seja bem vindo",nome)`
 
 5.2 - Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius.
 
