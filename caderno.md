@@ -95,7 +95,7 @@ R:A `menu `declaração permite apresentar uma escolha ao jogador:
 # 5 - Exercícios Python
 5.1 - Faça um programa que pergunte o nome do usuário e responda o usuário com: Seja bem vindo[nome do usuário].
 
-r: https://github.com/profedney/cadpython/blob/main/5bemvindo.py
+r: 
 
 nome=input("Qual seu nome?")
 
