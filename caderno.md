@@ -110,3 +110,4 @@ r: https://github.com/amandaanaju23/cadernopython/commit/02d22344aa2a716dcec7431
 5.3 - Faça um programa que peça para o usuário digite uma letra e verifique se a letra é vogal ou consoante
 
 r: https://github.com/amandaanaju23/cadernopython/blob/main/letra.py
+
