@@ -111,3 +111,7 @@ r: https://github.com/amandaanaju23/cadernopython/commit/02d22344aa2a716dcec7431
 
 r: https://github.com/amandaanaju23/cadernopython/blob/main/letra.py
 
+`char=input("digite uma letra")`
+`if char == "a":`
+   `print("voce digitou uma vogal")`
+
