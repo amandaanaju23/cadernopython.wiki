@@ -114,4 +114,5 @@ r: https://github.com/amandaanaju23/cadernopython/blob/main/letra.py
 `char=input("digite uma letra")`
 `if char == "a":`
    `print("voce digitou uma vogal")`
-
+`senão :`
+   `print ( "voce digitou uma consoante" )`
